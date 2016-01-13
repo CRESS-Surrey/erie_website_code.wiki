@@ -33,9 +33,14 @@
 * Creating new contents (already did)
 * Editing contents
  * Via the administration panel
-   * _Hands on: Creating a team member page. Checking the contents in view and node._
+   * _Hands on: Filtering by content type. Editing a member page._
  * Via the edit tab
    * _Hands on: Editing a basic page._
 
-Any questions?
+## Possible improvement in the contents
+ * Review that all the projects have all the information. E.g.: http://cress.soc.surrey.ac.uk/erie/projects/engaging-humber-%E2%80%93-developing-model
+ * Some of the profiles lack information (e.g. http://cress.soc.surrey.ac.uk/erie/node/43) or have a wrong link (e.g. http://cress.soc.surrey.ac.uk/erie/node/17)
+ * Quality of the images.
+
+## Any questions?
 
