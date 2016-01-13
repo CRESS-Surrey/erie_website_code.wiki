@@ -12,7 +12,7 @@
  * Revisions
  * Publish/unpublish
  * Extra options
- * _Hands on: Editing a basic page_
+ * _Hands on: Editing a basic page. Reverting the changes_
 
 * Publications page
  * Similar to basic page, but allows to upload files in the server.
