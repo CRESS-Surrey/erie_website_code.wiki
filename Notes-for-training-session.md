@@ -5,12 +5,14 @@
  * Structure, appearance, extend, configuration: dev
  * People and reports
 * Content types:
+
  * Basic pages (these affects to all Content Types):
   * Text format (filters) and WYSIWYG
   * Revisions
   * Publish/unpublish
   * Extra options
   * _Hands on: Editing a basic page_
+
  * Publications page
   * Similar to basic page, but allows to upload files in the server.
   * _Hands on: Editing the publications page and adding some PDF files_
