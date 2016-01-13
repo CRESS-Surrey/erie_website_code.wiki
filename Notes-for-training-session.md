@@ -23,4 +23,9 @@
  * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
  * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
 
-* Project page
+* Team member
+ * Includes first name, last name, position (all test), picture and more information (url). 
+ * Title is mandatory (although is invisible in landing page) - advice about standard naming
+ * _Hands on: Creating a team member page. Checking the contents in view and node._
+
+## Content types:
