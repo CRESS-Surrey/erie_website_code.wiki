@@ -28,4 +28,14 @@
  * Title is mandatory (although is invisible in landing page) - advice about standard naming
  * _Hands on: Creating a team member page. Checking the contents in view and node._
 
-## Content types:
+## Day-to-day of contents administration:
+
+* Creating new contents (already did)
+* Editing contents
+ * Via the administration panel
+   * _Hands on: Creating a team member page. Checking the contents in view and node._
+ * Via the edit tab
+   * _Hands on: Editing a basic page._
+
+Any questions?
+
