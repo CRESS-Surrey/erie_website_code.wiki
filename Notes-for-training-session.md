@@ -17,3 +17,7 @@
 * Publications page
  * Similar to basic page, but allows to upload files in the server.
  * _Hands on: Editing the publications page and adding some PDF files_
+
+* Project page
+ * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
+ * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
