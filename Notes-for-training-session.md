@@ -11,7 +11,6 @@
    * Publish/unpublish
    * Extra options
    * _Hands on: Editing a basic page_
- 
  * Publications page
-  * Similar to basic page, but allows to upload files in the server.
-  * _Hands on: Editing the publications page and adding some PDF files_
+   * Similar to basic page, but allows to upload files in the server.
+   * _Hands on: Editing the publications page and adding some PDF files_
