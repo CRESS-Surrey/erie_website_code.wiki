@@ -4,6 +4,7 @@
 * Content administration: key part
 * Structure, appearance, extend, configuration: dev
 * People and reports
+* Shortcuts to admin functionalities
 
 ## Content types:
 
@@ -21,3 +22,5 @@
 * Project page
  * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
  * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
+
+* Project page
