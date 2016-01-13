@@ -1,1 +1,1 @@
-Welcome to the erie_website_code wiki!
+This is a Wiki to document the development and training of the new ERIE website: http://cress.soc.surrey.ac.uk/erie/ (future URL: http://www.surrey.ac.uk/erie)
